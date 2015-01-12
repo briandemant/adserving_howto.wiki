@@ -1,10 +1,10 @@
 > **NOTE:** The examples all use the installation `education`, please replace all instances of `education` with your installation.
 >  Also `adspace id's` used here are taken from `education`, so replace them with `adspace id's` from your installation.
+ 
+See [Basic](https://github.com/briandemant/adserving_howto/wiki/Using-adserv.js-(Basic)) for basic usage.
 
 ## Load the Skin: 
-
-See [Basic](https://github.com/briandemant/adserving_howto/wiki/Using-adserv.js-(Basic)) for basic setup.
-
+ 
 > **What is a skin?** A skin is a banner type, in which both a regular banner (gif / html5 / flash) and a wallpaper is combined.
 
 Every adspace which is to be ignored when a skin is loaded, must have the property `excludeOnWallpaper` set to true. This is not nessesary for wallpaper as it is automatically excluded.
