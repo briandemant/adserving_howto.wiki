@@ -101,7 +101,7 @@ HTML for the page:
 <!doctype html>
 <html lang="en">  
 <body>
-	<div id="wallpaper"> <!------------------------------------ wallpaper div -->
+	<div id="wallpaper"> <!-- ==================== wallpaper div -->
 		<div id="topbanner">
 			<!-- Synchronously js code here -->
 		</div>
@@ -145,7 +145,7 @@ HTML for the page:
 ```html 
 <!doctype html>
 <html lang="en">  
-<body style="background-image: url('/images/wp.png')"> <!------------------- default wallpaper -->
+<body style="background-image: url('/images/wp.png')"> <!-- ======= default wallpaper -->
 		<div id="topbanner">
 			<!-- Synchronously js code here -->
 		</div>
