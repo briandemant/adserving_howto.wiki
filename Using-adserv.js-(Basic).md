@@ -1,5 +1,3 @@
-## Adserving 'append' method howto
-
 > **NOTE:** The examples all use the installation `education`, please replace all instances of `education` with your installation.
 >  Also `adspace id's` used here are taken from `education`, so replace them with `adspace id's` from your installation.
 
