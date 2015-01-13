@@ -14,7 +14,7 @@ New properties:
 * `adspace.excludeOnWallpaper` : set to true on all adspaces to be excluded
 * `wallpaperTarget` : set to `css id` of wallpaper if target is *NOT* body
 * `originalWallpaper` : set to filename (or partial/full path) if the site uses a wallpaper 
-wallpaperTarget
+
 I order to use skin with adserv.js, the adspace must first be loaded synchronously before `AdServ.load` is called.
 
 Synchronously js code (Used in all examples below):
