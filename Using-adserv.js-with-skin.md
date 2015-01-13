@@ -12,9 +12,9 @@ Every adspace which is to be ignored when a skin is loaded, must have the proper
 New properties:
 
 * `adspace.excludeOnWallpaper` : set to true on all adspaces to be excluded
-* `originalWallpaperTarget` : set to `css id` of wallpaper if target is *NOT* body
+* `wallpaperTarget` : set to `css id` of wallpaper if target is *NOT* body
 * `originalWallpaper` : set to filename (or partial/full path) if the site uses a wallpaper 
-
+wallpaperTarget
 I order to use skin with adserv.js, the adspace must first be loaded synchronously before `AdServ.load` is called.
 
 Synchronously js code (Used in all examples below):
@@ -132,7 +132,7 @@ And the async code
 	      { id : 11, target : 'plain_banner' },
 	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true },
 	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }	   ],
-	   originalWallpaperTarget : 'wallpaper',
+	   wallpaperTarget : 'wallpaper',
 	   wallpaper : { id : 78 }
 	});
 </script>
