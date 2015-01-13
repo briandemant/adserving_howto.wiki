@@ -9,8 +9,7 @@ Rules concerning wallpapers:
 
 * Wallpapers are considered **last** when includes/excludes are calculated.
 * Must be an image and cannot be flash or html5
-
-```
+ 
  
 ### When wallpaper is in body:
 
