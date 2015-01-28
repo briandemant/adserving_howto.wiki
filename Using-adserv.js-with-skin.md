@@ -11,9 +11,10 @@ Every adspace which is to be ignored when a skin is loaded, must have the proper
 
 New properties:
 
-* `adspace.excludeOnWallpaper` : set to true on all adspaces to be excluded
+* `adspace.excludeOnWallpaper` : set to true on all adspaces to be excluded OR
+* `excludeOnWallpaper` : list of adspaceid's to be excluded
 * `wallpaperTarget` : set to `css id` of wallpaper if target is *NOT* body
-* `originalWallpaper` : set to filename (or partial/full path) if the site uses a wallpaper 
+* `originalWallpaper` : set to filename (or partial/full path) or '' (empty string) if the site does not have a default wallpaper
 
 I order to use skin with adserv.js, the adspace must first be loaded synchronously before `AdServ.load` is called.
 
@@ -84,10 +85,12 @@ And the async code
   AdServ.load({
        keyword : '',
 	   searchword : '',
+	   originalWallpaper : '',
 	   adspaces : [
 	      { id : 11, target : 'plain_banner' },
-	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true },
-	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }	   ],
+	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true }, // excluded
+	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }  // excluded
+	   ],
 	   wallpaper : { id : 78 }
 	});
 </script>
@@ -130,9 +133,11 @@ And the async code
 	   searchword : '',
 	   adspaces : [
 	      { id : 11, target : 'plain_banner' },
-	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true },
-	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }	   ],
+	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true }, // excluded
+	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }  // excluded
+	   ],
 	   wallpaperTarget : 'wallpaper',
+	   originalWallpaper : '',
 	   wallpaper : { id : 78 }
 	});
 </script>
@@ -170,11 +175,35 @@ And the async code
 <script type="text/javascript">
   AdServ.load({
        keyword : '',
-	   searchword : '',
+	   searchword : '', 
 	   adspaces : [
 	      { id : 11, target : 'plain_banner' },
-	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true },
-	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }	   ],
+	      { id : 43, target : 'vertial_banner_left', excludeOnWallpaper: true }, // excluded
+	      { id : 31, target : 'vertial_banner_right', excludeOnWallpaper: true }  // excluded
+	   ],
+	   originalWallpaper: 'wp.png',
+	   wallpaper : { id : 78 }
+	});
+</script>
+```
+ 
+### Alternative way of marking adspaces for exclusion:
+
+HTML same as above and the async code
+
+```html
+<script type="text/javascript" 
+         src="http://education.adservinginternational.com/api/v2/js/adserv.js"></script>
+<script type="text/javascript">
+  AdServ.load({
+       keyword : '',
+	   searchword : '', 
+	   adspaces : [
+	      { id : 11, target : 'plain_banner' },
+	      { id : 43, target : 'vertial_banner_left' },  // excluded
+	      { id : 31, target : 'vertial_banner_right' }  // excluded
+       ],
+	   excludeOnWallpaper : [43, 31]
 	   originalWallpaper: 'wp.png',
 	   wallpaper : { id : 78 }
 	});
