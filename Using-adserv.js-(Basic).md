@@ -70,6 +70,7 @@ and then include the following in the page footer
 <script type="text/javascript">
   AdServ.load({
 	   keyword : 'sport',
+           searchword : '',
 	   adspaces : myadspaces
 	});
 </script>
