@@ -8,6 +8,7 @@ Welcome to the documentation on how to intetrage your site with [fmAdserving](ht
 * [Group by context](Using-adserv.js-with-context)
 * [With wallpaper](Using-adserv.js-with-wallpaper)
 * [With synchronous loaded adspaces](Using-adserv.js-with-synchronous-loaded-adspaces)
+* [legacy global variables (ba_adspaces)](Using-adserv.js-with-legacy-global-values)
 
-> ### Comming soon
+### Comming soon
 > * [F.A.Q.](F.A.Q.) 
