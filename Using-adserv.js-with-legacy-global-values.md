@@ -3,7 +3,7 @@
 <div style='color:red'>
 ## NOTE
 
-Do not use global variables when starting from scratch .. see [basic](Using-adserv.js)
+Do not use global variables when starting from scratch .. see [basic](Using-adserv.js-(Basic))
 </div>
 ## Global variables 
 
