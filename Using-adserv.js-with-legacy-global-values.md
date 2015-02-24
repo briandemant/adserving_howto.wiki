@@ -7,7 +7,7 @@ When migrating from old global variables the following method can be used.
 
 ### Usage:
 
-Add the ads on your page:
+The traditional way to put ads on your page:
 
 ```html 
 <div class="ad" id="ad_target">
