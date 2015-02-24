@@ -10,5 +10,6 @@ Welcome to the documentation on how to intetrage your site with [fmAdserving](ht
 * [With synchronous loaded adspaces](Using-adserv.js-with-synchronous-loaded-adspaces)
 * [legacy global variables (ba_adspaces)](Using-adserv.js-with-legacy-global-values)
 
-### Comming soon
-> * [F.A.Q.](F.A.Q.) 
+### responsive.js
+_comming soon_
+ 
