@@ -1,10 +1,10 @@
 > **NOTE:** The examples all use the installation `education`, please replace all instances of `education` with your installation.
 >  Also `adspace id's` used here are taken from `education`, so replace them with `adspace id's` from your installation.
-<div style='color:red'>
+
 ## NOTE
 
-Do not use global variables when starting from scratch .. see [basic](Using-adserv.js-(Basic))
-</div>
+**Do not** use global variables when starting from scratch .. see [basic](Using-adserv.js-(Basic))
+
 ## Global variables 
 
 When migrating from old global variables the following method can be used.
