@@ -24,5 +24,5 @@ to
 
 ```
 <script type="text/javascript" 
-         src="http://education.adservinginternational.com/api/v2/js/**responsive**.js"></script>
+         src="http://education.adservinginternational.com/api/v2/js/responsive.js"></script>
 ```
