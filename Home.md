@@ -28,4 +28,5 @@ responsive.js
          src="http://education.adservinginternational.com/api/v2/js/responsive.js"></script>
 ```
 
-in the reponsive version all target elements which are either "display:none", "opacity:0" or "visibility:hidden" are **NOT** loaded and therefore not countet. But will be later, if/when they later are made visible
+## Differences
+The reponsive version all target elements which are either "display:none", "opacity:0" or "visibility:hidden" are **NOT** loaded and therefore not countet. But will be later, if/when they later are made visible
