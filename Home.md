@@ -11,5 +11,5 @@ Welcome to the documentation on how to intetrage your site with [fmAdserving](ht
 * [legacy global variables (ba_adspaces)](Using-adserv.js-with-legacy-global-values)
 
 ### responsive.js
-_comming soon_
  
+see documentation for adserv.js
