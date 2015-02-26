@@ -12,8 +12,9 @@ Welcome to the documentation on how to intetrage your site with [fmAdserving](ht
 
 ### responsive.js
  
-see documentation for adserv.js BUT change the script from 
+see documentation for adserv.js BUT in all examples change the script from 
  
+adserv.js
 ```
 <script type="text/javascript" 
          src="http://education.adservinginternational.com/api/v2/js/adserv.js"></script>
@@ -21,7 +22,7 @@ see documentation for adserv.js BUT change the script from
 
 to  
 
-
+responsive.js
 ```
 <script type="text/javascript" 
          src="http://education.adservinginternational.com/api/v2/js/responsive.js"></script>
